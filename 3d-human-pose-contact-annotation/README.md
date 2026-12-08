@@ -51,12 +51,6 @@ Skills Demonstrated:
 8. Team Training and Coaching
 
 
-
-<img width="659" height="490" alt="Screenshot 2026-10-20 153142" src="https://github.com/user-attachments/assets/2623f7ca-725a-4197-8a4a-e181fd769980" />
-<img width="1745" height="989" alt="Screenshot 2026-10-02 135901" src="https://github.com/user-attachments/assets/3d7e587b-ac42-4064-a8d7-21b3ea3ce56c" />
-<img width="508" height="405" alt="Screenshot 2026-09-28 151121" src="https://github.com/user-attachments/assets/29d8ce38-ed1e-417a-bce4-4e6c2567b485" />
-<img width="351" height="305" alt="Screenshot 2026-09-28 150742" src="https://github.com/user-attachments/assets/39e8270a-befc-4160-b8fc-e3682851ec64" />
-
 Project Status:
 
 Ongoing
